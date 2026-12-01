@@ -71,7 +71,7 @@ window.IA_CONFIG = {
 
   /* ---- Cafe: Membresia FertiCafe (decidida 2026-11-14, reemplaza la cohorte y el Plan Cafetal) ---- */
   cafe_precio_membresia_cop: "50.000",            // pago mensual
-  cafe_clase_horario: "jueves de 7:00 a 8:00 p. m. (hora Colombia)",
+  cafe_clase_horario: "primer y tercer jueves de cada mes, de 7:00 a 8:00 p. m. (hora Colombia)",
   // Botones "QUIERO SER MIEMBRO": abren el WhatsApp del bot (mismo numero que
   // cafe_wa_diagnostico) para que el pago quede amarrado al productor y la
   // membresia se active sola (decision de Eduard 2026-11-16, sin grupo).
