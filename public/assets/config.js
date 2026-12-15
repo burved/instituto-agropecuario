@@ -50,6 +50,9 @@ window.IA_CONFIG = {
   /* ---- Cafe: WhatsApp ---- */
   cafe_wa_grupo_webinar: "https://wa.me/15557389605?text=Hola%2C%20me%20inscrib%C3%AD%20a%20la%20clase%20para%20cafeteros", // 2026-11-23: sin grupo; abre el WhatsApp del bot
   cafe_wa_grupo_cohorte: "",         // https://chat.whatsapp.com/XXXX
+  // 2026-12-14: entrada directa a FertiCafe sin pasar por la clase (enlace discreto al final de /cafe/
+  // y destino de los anuncios de mensajes de WhatsApp). Mismo bot.
+  cafe_wa_diagnostico_directo: "https://wa.me/15557389605?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratis",
   cafe_wa_diagnostico: "15557389605", // SOLO DIGITOS del numero de WhatsApp Cloud API que da Meta,
                                      // con indicativo y sin +  (ej: "573001234567").
                                      // Es el numero al que el cafetero manda el bloque #DIAG.
