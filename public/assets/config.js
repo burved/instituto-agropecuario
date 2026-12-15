@@ -52,6 +52,8 @@ window.IA_CONFIG = {
   cafe_wa_grupo_cohorte: "",         // https://chat.whatsapp.com/XXXX
   // 2026-12-14: entrada directa a FertiCafe sin pasar por la clase (enlace discreto al final de /cafe/
   // y destino de los anuncios de mensajes de WhatsApp). Mismo bot.
+  // 2026-12-14: botones de /cafe/ayuda/ (abre el bot; "hola" muestra el menu).
+  cafe_wa_ayuda: "https://wa.me/15557389605?text=Hola%2C%20necesito%20ayuda",
   cafe_wa_diagnostico_directo: "https://wa.me/15557389605?text=Hola%2C%20quiero%20mi%20diagn%C3%B3stico%20gratis",
   cafe_wa_diagnostico: "15557389605", // SOLO DIGITOS del numero de WhatsApp Cloud API que da Meta,
                                      // con indicativo y sin +  (ej: "573001234567").
