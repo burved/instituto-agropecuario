@@ -94,7 +94,7 @@ window.IA_CONFIG = {
   pixel_meta: "1699723488488175",  // 2026-12-22: pixel web "Instituto Agropecuario - Web" (cuenta pub. 962125120838007)
   google_tag: "G-QG02N7XSBN",      // 2026-12-22: GA4 cuenta "Instituto Agropecuario", flujo web 16606335512. Sin Google Ads aun.
   pixel_tiktok: "",                // ID del pixel de TikTok (ej: "CXXXXXXXXXXXXXXXXXXX")
-  clarity_id: "",                  // ID del proyecto de Microsoft Clarity (ej: "abcd1234ef")
+  clarity_id: "zx3rku6mpn",        // 2026-12-22: proyecto Clarity "Instituto Agropecuario" (cuenta Google de Eduard)
 
   /* ---- Legal / marca ---- */
   marca: "Instituto Agropecuario",
