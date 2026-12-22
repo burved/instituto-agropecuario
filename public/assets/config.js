@@ -42,10 +42,11 @@ window.IA_CONFIG = {
      Si Eduard hace UN solo webinar "Finca con Cobertura" para cafe y gallinas,
      deja estos vacios y reutiliza fecha_webinar / hora_webinar / fecha_iso_webinar. */
   cafe_fecha_webinar: "Jueves 21 de enero",   // 2026-12-22: fecha decidida por Eduard
-  cafe_hora_webinar: "7:00 p. m. (hora Colombia)", // 2026-12-22: hora asumida (misma de las clases de miembros); confirmar con Eduard
+  cafe_hora_webinar: "7:00 p. m. (hora Colombia)", // 2026-12-22: hora confirmada por Eduard
   cafe_duracion_webinar: "90 minutos",
   cafe_fecha_iso_webinar: "2027-01-21T19:00:00-05:00",       // "2026-09-11T19:00:00-05:00" (cuenta regresiva)
   cafe_url_sala: "",
+  cafe_url_calendario: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Clase%20gratis%20FertiCaf%C3%A9%3A%20deja%20de%20abonar%20tu%20cafetal%20a%20ciegas&dates=20270122T000000Z%2F20270122T013000Z&ctz=America%2FBogota&details=Clase%20gratis%20en%20vivo%20con%20Eduard%20Burbano%2C%20Instituto%20Agropecuario.%20El%20enlace%20para%20entrar%20llega%20ese%20d%C3%ADa%20al%20grupo%20de%20WhatsApp%20de%20la%20clase%3A%20https%3A%2F%2Fchat.whatsapp.com%2FFYGp5QFdeuX8ID6tkOHTar%0ATen%20a%20mano%20los%20datos%20de%20tu%20lote%3A%20variedad%2C%20edad%2C%20n%C3%BAmero%20de%20matas%2C%20sombra%20y%20an%C3%A1lisis%20de%20suelo%20si%20lo%20tienes.", // 2026-12-22: Google Calendar, 21-ene-2027 7:00-8:30 p. m. COT; si cambia la fecha u hora, regenerarlo
 
   /* ---- Cafe: WhatsApp ---- */
   cafe_wa_grupo_webinar: "https://chat.whatsapp.com/FYGp5QFdeuX8ID6tkOHTar", // 2026-12-22: grupo "Clase FertiCafé – 21 de enero" (solo admins escriben; sin aprobación). WhatsApp Business no permitió crear Comunidad

@@ -167,6 +167,9 @@
           pagina: window.location.pathname,
           enviado_en: new Date().toISOString()
         });
+        /* El motor etiqueta en GHL "clase-AAAA-MM-DD" para disparar los correos de esa clase. */
+        var isoClase = String((window.IA_CONFIG || {}).cafe_fecha_iso_webinar || "");
+        if (/^\/cafe\/?(index\.html)?$/.test(window.location.pathname) && isoClase) payload.clase = isoClase.slice(0, 10);
         guardarLead(payload);
 
         var destino = form.getAttribute("data-destino") || "/gracias/";
