@@ -48,7 +48,7 @@ window.IA_CONFIG = {
   cafe_url_sala: "",
 
   /* ---- Cafe: WhatsApp ---- */
-  cafe_wa_grupo_webinar: "",          // 2026-12-22: enlace https://chat.whatsapp.com/... de la COMUNIDAD de la clase (avisos). PENDIENTE: sin esto el boton de /cafe/gracias/ no abre nada
+  cafe_wa_grupo_webinar: "https://chat.whatsapp.com/FYGp5QFdeuX8ID6tkOHTar", // 2026-12-22: grupo "Clase FertiCafé – 21 de enero" (solo admins escriben; sin aprobación). WhatsApp Business no permitió crear Comunidad
   cafe_wa_grupo_cohorte: "",         // https://chat.whatsapp.com/XXXX
   // 2026-12-14: entrada directa a FertiCafe sin pasar por la clase (enlace discreto al final de /cafe/
   // y destino de los anuncios de mensajes de WhatsApp). Mismo bot.
