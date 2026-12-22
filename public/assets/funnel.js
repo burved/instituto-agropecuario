@@ -153,8 +153,10 @@
         new FormData(form).forEach(function (v, k) { datos[k] = String(v).trim(); });
 
         if (!datos.nombre || datos.nombre.length < 2) return fallo("Escribe tu nombre.");
-        if ((datos.whatsapp || "").replace(/\D/g, "").length < 7) return fallo("Escribe tu numero de WhatsApp con indicativo.");
-        /* El correo es OPCIONAL (WhatsApp es el canal central): solo se valida si lo escribieron. */
+        if ((datos.whatsapp || "").replace(/\D/g, "").length < 7) return fallo("Escribe tu número de WhatsApp completo.");
+        /* El correo es obligatorio solo si el campo lleva "required" en la pagina (en /cafe/ si, 2026-12-22). */
+        var campoCorreo = form.querySelector("[name=correo]");
+        if (campoCorreo && campoCorreo.required && !datos.correo) return fallo("Escribe tu correo. Sirve el de un familiar.");
         if (datos.correo && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(datos.correo)) return fallo("Revisa tu correo: parece incompleto.");
 
         if (error) error.style.display = "none";

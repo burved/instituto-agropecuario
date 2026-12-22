@@ -28,6 +28,11 @@
   - Sin filtro de hectareas: el filtro es ser cafetero con tierra.
   - Formulario: nombre y WhatsApp obligatorios, correo opcional (decision de Eduard 2026-11-14: no todos los productores tienen correo); repetido en los bloques clave.
   - Nivel 1 gratis; la oferta (membresia) se presenta al final de la clase, no aqui.
+  Revision de Camilo (2026-12-18) aplicada 2026-12-22:
+  - Todo lleva a la clase: registro -> grupo (comunidad) de WhatsApp -> clase. El WhatsApp del
+    bot ya no aparece aqui; se entrega dentro de la clase, despues del diagnostico en vivo.
+  - Correo obligatorio (respaldo del enlace; sirve el de un familiar), WhatsApp sin indicativo,
+    instruccion explicita de tocar el boton, fecha concreta de la clase.
   Correcciones del mentor (Sesion 101, 2026-11-26) aplicadas 2026-11-27 (2a pasada: textos cortos para que el
   boton quepa en la 1a pantalla a 360 px, boton rojo, lenguaje sin genero: "Cafetero:" -> "Deja de abonar tu cafetal"):
   - Pre-titular con las 3 preguntas; "finca chica o grande" baja bajo el formulario.
@@ -42,18 +47,18 @@
       <span class="pretitular">¿Qué abono, cuánto y cuándo?</span>
       <h1>Deja de abonar tu cafetal a ciegas</h1>
       <p class="subtitular">
-        Clase <strong>gratis</strong> por internet. Te aviso por WhatsApp el día y la hora.
+        Clase <strong>gratis</strong> en vivo por internet. Llena tus datos y toca el botón rojo.
       </p>
     </div>
 
     <div class="max-720" id="registro">
       <form class="form-caja" data-form-registro data-destino="/cafe/gracias/">
         <div class="campo"><label for="nombre">Tu nombre <span class="pista">· para saludarte</span></label><input id="nombre" name="nombre" type="text" placeholder="Ej.: Ana o Pedro" autocomplete="name" required></div>
-        <div class="campo"><label for="whatsapp">Tu WhatsApp <span class="pista">· ahí te llega el enlace</span></label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" placeholder="+57 300 000 0000" autocomplete="tel" required></div>
-        <div class="campo"><label for="correo">Tu correo <span class="pista">· opcional</span></label><input id="correo" name="correo" type="email" autocomplete="email" placeholder="Sirve el de un familiar"></div>
+        <div class="campo"><label for="whatsapp">Tu WhatsApp <span class="pista">· para el grupo</span></label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" placeholder="300 000 0000" autocomplete="tel" required></div>
+        <div class="campo"><label for="correo">Tu correo <span class="pista">· de respaldo</span></label><input id="correo" name="correo" type="email" autocomplete="email" placeholder="Sirve el de un hijo o un familiar" required></div>
         <button type="submit" class="btn btn-lg btn-rojo">QUIERO MI PUESTO</button>
         <p class="form-error"></p>
-        <p class="form-legal">No se pide tarjeta. Te avisamos de la clase por WhatsApp. Puedes salirte cuando quieras.</p>
+        <p class="form-legal">No se pide tarjeta. Al tocar el botón te llevamos al grupo de WhatsApp de la clase. Puedes salirte cuando quieras.</p>
       </form>
       <p class="chico centro">
         📅 <strong><span data-cfg="cafe_fecha_webinar"></span></strong>
@@ -180,11 +185,12 @@
       <form class="form-caja" data-form-registro data-destino="/cafe/gracias/">
         <h3>Aparta tu puesto en la clase</h3>
         <div class="campo"><label for="nombre2">Tu nombre <span class="pista">· para saludarte</span></label><input id="nombre2" name="nombre" type="text" placeholder="Ej.: Ana o Pedro" autocomplete="name" required></div>
-        <div class="campo"><label for="whatsapp2">Tu WhatsApp <span class="pista">· ahí te llega el enlace</span></label><input id="whatsapp2" name="whatsapp" type="tel" inputmode="tel" placeholder="+57 300 000 0000" autocomplete="tel" required></div>
-        <div class="campo"><label for="correo2">Tu correo <span class="pista">· opcional</span></label><input id="correo2" name="correo" type="email" autocomplete="email" placeholder="Sirve el de un familiar"></div>
+        <div class="campo"><label for="whatsapp2">Tu WhatsApp <span class="pista">· para el grupo</span></label><input id="whatsapp2" name="whatsapp" type="tel" inputmode="tel" placeholder="300 000 0000" autocomplete="tel" required></div>
+        <div class="campo"><label for="correo2">Tu correo <span class="pista">· de respaldo</span></label><input id="correo2" name="correo" type="email" autocomplete="email" placeholder="Sirve el de un hijo o un familiar" required></div>
+        <p class="chico mb0">Llena los tres datos y toca el botón rojo:</p>
         <button type="submit" class="btn btn-lg btn-rojo">QUIERO MI PUESTO</button>
         <p class="form-error"></p>
-        <p class="form-legal">No se pide tarjeta. Te avisamos de la clase por WhatsApp.</p>
+        <p class="form-legal">No se pide tarjeta. Al tocar el botón te llevamos al grupo de WhatsApp de la clase.</p>
       </form>
     </div>
 
@@ -246,7 +252,7 @@
       <div class="card">
         <ul class="bullets">
           <li><strong>La clase completa</strong>, con las causas y con lo que sí está en tus manos.</li>
-          <li><strong>Tu primer diagnóstico de abonada, gratis</strong>, por WhatsApp, con los datos de tu lote.</li>
+          <li><strong>Tu primer diagnóstico de abonada, gratis</strong>, con los datos de tu lote: en la clase te explico cómo pedirlo.</li>
           <li><strong>Las prácticas de costo cero</strong> que ayudan al suelo con lo que ya hay en la finca, empezando por la pulpa del café.</li>
           <li><strong>La respuesta a tu pregunta</strong> si la escribes en el chat.</li>
         </ul>
@@ -293,8 +299,7 @@
         </p>
         <p>
           Yo también soy de esta tierra. Aquí uno no puede dar un mal consejo el viernes y
-          desaparecer el sábado, <strong>porque el sábado nos volvemos a encontrar en la plaza de
-          Popayán</strong>.
+          desaparecer el sábado, <strong>porque el sábado nos volvemos a encontrar en la plaza</strong>.
         </p>
         <ul class="credenciales">
           <li><span data-cfg="cargo_experto"></span> de la Universidad del Cauca.</li>
@@ -339,9 +344,9 @@
         </div>
       </details>
       <details>
-        <summary>¿Tengo que dejar correo?</summary>
+        <summary>¿Por qué me piden correo?</summary>
         <div class="respuesta">
-          <p>No es obligatorio. El aviso de la clase llega por WhatsApp. Si tienes correo, o el de un hijo o un familiar que te avise, déjalo: por ahí te mandamos también el enlace y materiales, como respaldo.</p>
+          <p>Es el respaldo: si el mensaje de WhatsApp se te pierde, el enlace de la clase también te llega al correo. Si no tienes, sirve el de un hijo o un familiar que te avise.</p>
         </div>
       </details>
       <details>
@@ -377,22 +382,18 @@
       <form class="form-caja" data-form-registro data-destino="/cafe/gracias/">
         <h3>Aparta tu puesto</h3>
         <div class="campo"><label for="nombre3">Tu nombre <span class="pista">· para saludarte</span></label><input id="nombre3" name="nombre" type="text" placeholder="Ej.: Ana o Pedro" autocomplete="name" required></div>
-        <div class="campo"><label for="whatsapp3">Tu WhatsApp <span class="pista">· ahí te llega el enlace</span></label><input id="whatsapp3" name="whatsapp" type="tel" inputmode="tel" placeholder="+57 300 000 0000" autocomplete="tel" required></div>
-        <div class="campo"><label for="correo3">Tu correo <span class="pista">· opcional</span></label><input id="correo3" name="correo" type="email" autocomplete="email" placeholder="Sirve el de un familiar"></div>
+        <div class="campo"><label for="whatsapp3">Tu WhatsApp <span class="pista">· para el grupo</span></label><input id="whatsapp3" name="whatsapp" type="tel" inputmode="tel" placeholder="300 000 0000" autocomplete="tel" required></div>
+        <div class="campo"><label for="correo3">Tu correo <span class="pista">· de respaldo</span></label><input id="correo3" name="correo" type="email" autocomplete="email" placeholder="Sirve el de un hijo o un familiar" required></div>
+        <p class="chico mb0">Llena los tres datos y toca el botón rojo:</p>
         <button type="submit" class="btn btn-lg btn-rojo">QUIERO MI PUESTO</button>
         <p class="form-error"></p>
-        <p class="form-legal">No se pide tarjeta. Te avisamos de la clase por WhatsApp.</p>
+        <p class="form-legal">No se pide tarjeta. Al tocar el botón te llevamos al grupo de WhatsApp de la clase.</p>
       </form>
     </div>
 
     <div class="centro max-720">
       <p class="firma">Nos vemos en la clase ☕</p>
       <p class="chico"><span data-cfg="nombre_experto"></span> — <span data-cfg="cargo_experto"></span></p>
-    </div>
-
-    <div class="centro max-720 mt-m">
-      <p class="chico">¿Ya me conoces y no quieres esperar la clase?
-        <a data-cfg-href="cafe_wa_diagnostico_directo" href="#">Pide tu diagnóstico gratis por WhatsApp</a>.</p>
     </div>
 
   </div>
