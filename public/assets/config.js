@@ -89,6 +89,13 @@ window.IA_CONFIG = {
   cafe_url_pago_membresia_web: "https://ferticafe.onrender.com/membresia/pagar",
   cafe_wa_membresia_pagada: "https://wa.me/15557389605?text=Hola%2C%20ya%20pagu%C3%A9%20mi%20membres%C3%ADa", // boton de /cafe/bienvenida/
 
+  /* ---- Medicion (S 2026-12-18): pixeles y Clarity en TODAS las paginas ----
+     Vacio = no se carga nada. Solo se pega el ID, no el codigo completo. */
+  pixel_meta: "1699723488488175",  // 2026-12-22: pixel web "Instituto Agropecuario - Web" (cuenta pub. 962125120838007)
+  google_tag: "",                  // ID de Google: "G-XXXXXXX" (Analytics) o "AW-XXXXXXX" (Ads)
+  pixel_tiktok: "",                // ID del pixel de TikTok (ej: "CXXXXXXXXXXXXXXXXXXX")
+  clarity_id: "",                  // ID del proyecto de Microsoft Clarity (ej: "abcd1234ef")
+
   /* ---- Legal / marca ---- */
   marca: "Instituto Agropecuario",
   dominio: "institutoagropecuario.com",

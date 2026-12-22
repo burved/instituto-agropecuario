@@ -336,8 +336,80 @@
     });
   }
 
+  /* ---------- Medicion: Meta, Google, TikTok y Clarity ----------
+     Cada uno se carga solo si su ID esta en config.js. Eventos:
+     - Lead: al llegar a una pagina /gracias/ (el formulario redirige alli).
+     - Purchase: en /cafe/bienvenida/?id=<transaccion Wompi>, una vez por transaccion. */
+  function script(src) {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = src;
+    document.head.appendChild(s);
+  }
+
+  function medicion() {
+    var cfg = window.IA_CONFIG || {};
+    var ruta = window.location.pathname;
+    var esLead = /\/gracias\/?$/.test(ruta);
+    var idPago = /\/cafe\/bienvenida\/?$/.test(ruta) ? new URLSearchParams(window.location.search).get("id") : "";
+    var esCompra = false;
+    if (idPago && /^[A-Za-z0-9-]{6,80}$/.test(idPago)) {
+      try {
+        var llave = "ia_compra_" + idPago;
+        if (!localStorage.getItem(llave)) { localStorage.setItem(llave, "1"); esCompra = true; }
+      } catch (e) { esCompra = true; }
+    }
+    var valor = parseFloat(String(cfg.cafe_precio_membresia_cop || "").replace(/\./g, "").replace(",", ".")) || 0;
+    var compra = { value: valor, currency: "COP" };
+
+    if (cfg.pixel_meta) {
+      var f = window;
+      if (!f.fbq) {
+        var n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+        if (!f._fbq) f._fbq = n;
+        n.push = n; n.loaded = true; n.version = "2.0"; n.queue = [];
+        script("https://connect.facebook.net/en_US/fbevents.js");
+      }
+      f.fbq("init", cfg.pixel_meta);
+      f.fbq("track", "PageView");
+      if (esLead) f.fbq("track", "Lead");
+      if (esCompra) f.fbq("track", "Purchase", compra);
+    }
+
+    if (cfg.google_tag) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      script("https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(cfg.google_tag));
+      window.gtag("js", new Date());
+      window.gtag("config", cfg.google_tag);
+      if (esLead) window.gtag("event", "generate_lead");
+      if (esCompra) window.gtag("event", "purchase", { value: valor, currency: "COP", transaction_id: idPago });
+    }
+
+    if (cfg.pixel_tiktok) {
+      var w = window, t = "ttq";
+      w.TiktokAnalyticsObject = t;
+      var ttq = w[t] = w[t] || [];
+      ttq.methods = ["page", "track", "identify", "instances", "debug", "on", "off", "once", "ready", "alias", "group", "enableCookie", "disableCookie"];
+      ttq.setAndDefer = function (o, m) { o[m] = function () { o.push([m].concat(Array.prototype.slice.call(arguments, 0))); }; };
+      for (var i = 0; i < ttq.methods.length; i++) ttq.setAndDefer(ttq, ttq.methods[i]);
+      ttq._i = ttq._i || {}; ttq._i[cfg.pixel_tiktok] = []; ttq._t = ttq._t || {}; ttq._t[cfg.pixel_tiktok] = +new Date();
+      ttq._o = ttq._o || {}; ttq._o[cfg.pixel_tiktok] = {};
+      script("https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=" + encodeURIComponent(cfg.pixel_tiktok) + "&lib=" + t);
+      ttq.page();
+      if (esLead) ttq.track("SubmitForm");
+      if (esCompra) ttq.track("CompletePayment", compra);
+    }
+
+    if (cfg.clarity_id) {
+      window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+      script("https://www.clarity.ms/tag/" + encodeURIComponent(cfg.clarity_id));
+    }
+  }
+
   /* ---------- Arranque ---------- */
   function iniciar() {
+    medicion();
     configurar();
     comprobanteWompi();
     guardarUtms();

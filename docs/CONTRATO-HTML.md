@@ -1,7 +1,9 @@
 # CONTRATO TÉCNICO — cómo se escribe cada página
 
 Todas las páginas son **HTML estático puro**, sin build, sin frameworks, sin CDN de terceros
-(salvo Google Fonts). Se despliegan tal cual en Cloudflare Pages con directorio de salida `public/`.
+(salvo Google Fonts y la medición: píxel de Meta, etiqueta de Google, píxel de TikTok y Microsoft
+Clarity, que carga solo `funnel.js` cuando su ID está en `config.js`; nunca se pegan en las páginas).
+Se despliegan tal cual en Cloudflare Pages con directorio de salida `public/`.
 
 ## 1. Bloque `<head>` obligatorio (copiar literal, cambiando solo title/description/OG y la profundidad de las rutas)
 
