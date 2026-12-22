@@ -93,7 +93,7 @@ window.IA_CONFIG = {
      Vacio = no se carga nada. Solo se pega el ID, no el codigo completo. */
   pixel_meta: "1699723488488175",  // 2026-12-22: pixel web "Instituto Agropecuario - Web" (cuenta pub. 962125120838007)
   google_tag: "G-QG02N7XSBN",      // 2026-12-22: GA4 cuenta "Instituto Agropecuario", flujo web 16606335512. Sin Google Ads aun.
-  pixel_tiktok: "",                // ID del pixel de TikTok (ej: "CXXXXXXXXXXXXXXXXXXX")
+  pixel_tiktok: "DCL9M8BC77U6PVDIVG40", // 2026-12-22: pixel web "Instituto Agropecuario Web" (cuenta pub. TikTok 7722149056121864213)
   clarity_id: "zx3rku6mpn",        // 2026-12-22: proyecto Clarity "Instituto Agropecuario" (cuenta Google de Eduard)
 
   /* ---- Legal / marca ---- */
